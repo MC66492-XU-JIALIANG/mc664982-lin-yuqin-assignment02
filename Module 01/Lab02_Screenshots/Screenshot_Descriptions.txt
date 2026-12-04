@@ -1,0 +1,36 @@
+Screenshot Descriptions
+=======================
+
+Source long screenshot: Lab02 - CISC7204 Assgn02 Module 01 - Lab02 MC664982 LIN YUQIN.png
+Each PNG is a direct crop of the original long screenshot. The original image was not edited or overwritten.
+Adjacent crops intentionally overlap so that code and its corresponding output remain together.
+
+01_Introduction_and_Library_Setup.png
+Description: Introduces Matplotlib line plots and installs or imports the required libraries.
+
+02_Dataset_Loading_and_Inspection.png
+Description: Loads the Canadian immigration dataset and verifies its initial structure and values.
+
+03_Year_Columns_and_Data_Preparation.png
+Description: Defines the year columns and prepares the indexed dataframe for visualization.
+
+04_Matplotlib_and_Line_Plot_Basics.png
+Description: Introduces plotting in pandas and creates the initial line-plot data.
+
+05_Haiti_Immigration_Line_Plots.png
+Description: Creates the first Haiti immigration line charts with their rendered outputs.
+
+06_Haiti_Plot_Customization_and_Annotation.png
+Description: Adds titles, labels, and recession annotations to the Haiti trend chart.
+
+07_China_and_India_Initial_Comparison.png
+Description: Prepares and plots China and India immigration trends for comparison.
+
+08_China_and_India_Customized_Line_Chart.png
+Description: Displays the corrected and customized two-country immigration line chart.
+
+09_Top_Five_Countries_Preparation.png
+Description: Calculates the leading source countries and prepares their yearly series for plotting.
+
+10_Top_Five_Countries_Chart_and_Conclusion.png
+Description: Displays the final top-five-country line chart and concludes the lab.

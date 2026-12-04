@@ -1,0 +1,36 @@
+Screenshot Descriptions
+=======================
+
+Source long screenshot: CISC7204 Assgn02 Module 04 - Lab01 MC664982 LIN YUQIN.png
+Each PNG is a direct crop of the original long screenshot. The original image was not edited or overwritten.
+Adjacent crops intentionally overlap so that code and its corresponding output remain together.
+
+01_Plotly_Introduction_and_Scatter_Plots.png
+Description: Introduces Plotly graph objects and creates the initial scatter plots.
+
+02_Line_Plot_Examples.png
+Description: Creates Plotly line charts and displays their interactive results.
+
+03_Bar_and_Histogram_Charts.png
+Description: Builds bar and histogram visualizations with their notebook outputs.
+
+04_Bubble_Pie_and_Sunburst_Charts.png
+Description: Demonstrates bubble, pie, and sunburst chart construction.
+
+05_Airline_Dataset_Loading_and_Inspection.png
+Description: Loads the airline dataset and displays the prepared flight records.
+
+06_Airline_Scatter_Plot.png
+Description: Creates the airline scatter plot and records the related interpretation.
+
+07_Airline_Line_and_Bar_Charts.png
+Description: Builds airline line and bar charts from grouped flight data.
+
+08_Airline_Histogram.png
+Description: Creates and displays the airline histogram with its preparation code.
+
+09_Airline_Bubble_and_Pie_Charts.png
+Description: Produces airline bubble and pie visualizations with their results.
+
+10_Airline_Sunburst_Chart_and_Conclusion.png
+Description: Creates the final airline sunburst chart and concludes the Plotly lab.

@@ -1,0 +1,36 @@
+Screenshot Descriptions
+=======================
+
+Source long screenshot: Lab01 - CISC7204 Assgn02 Module 05Final - Lab01 MC664982 LIN YUQIN.png
+Each PNG is a direct crop of the original long screenshot. The original image was not edited or overwritten.
+Adjacent crops intentionally overlap so that code and its corresponding output remain together.
+
+01_Project_Introduction_and_Setup.png
+Description: Presents the final-project scenario, objectives, data fields, and library setup.
+
+02_Data_Import_and_Yearly_Sales.png
+Description: Imports the automobile dataset and creates the first yearly sales chart.
+
+03_Recession_Annotations_and_Advertising_Trends.png
+Description: Annotates recession years and compares advertising expenditure with sales.
+
+04_Recession_Sales_Comparison.png
+Description: Compares recession and non-recession sales using overall and vehicle-wise bar charts.
+
+05_GDP_and_Seasonality_Analysis.png
+Description: Creates GDP subplots and the seasonality bubble chart with their results.
+
+06_Consumer_Confidence_and_Price_Scatter_Plots.png
+Description: Analyzes consumer confidence, vehicle price, and sales during recessions.
+
+07_Advertising_Expenditure_by_Economic_Period.png
+Description: Creates the advertising expenditure pie chart for recession and non-recession periods.
+
+08_Vehicle_Type_Advertising_and_Unemployment.png
+Description: Shows vehicle-type advertising shares and analyzes unemployment effects on sales.
+
+09_Recession_Regional_Sales_Map_Preparation.png
+Description: Prepares the state sales data and GeoJSON inputs for the optional choropleth map.
+
+10_Recession_Sales_Choropleth_and_Conclusion.png
+Description: Displays the completed recession sales map and the final project conclusion.

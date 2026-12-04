@@ -1,0 +1,36 @@
+Screenshot Descriptions
+=======================
+
+Source long screenshot: Lab01 - CISC7204 Assgn02 Module 02 - Lab01 MC664982 LIN YUQIN.png
+Each PNG is a direct crop of the original long screenshot. The original image was not edited or overwritten.
+Adjacent crops intentionally overlap so that code and its corresponding output remain together.
+
+01_Introduction_Setup_and_Data_Loading.png
+Description: Introduces area plots, histograms, and bar charts and loads the immigration data.
+
+02_Top_Countries_Area_Plot.png
+Description: Prepares the leading countries and creates the first stacked area chart with its output.
+
+03_Area_Plot_Styles_and_Lower_Countries.png
+Description: Shows alternate area-plot styles and comparisons for lower-contributing countries.
+
+04_Additional_Area_Plots_and_Histogram_Setup.png
+Description: Completes the area-plot examples and begins histogram preparation.
+
+05_Single_Country_Histograms.png
+Description: Calculates frequency bins and produces introductory single-country histograms.
+
+06_Multi_Country_Histogram_Comparison.png
+Description: Creates overlapping histogram comparisons for multiple countries.
+
+07_Unstacked_and_Stacked_Histograms.png
+Description: Displays additional grouped histogram styles with their code and outputs.
+
+08_Vertical_Bar_Chart_Basics.png
+Description: Introduces bar charts and creates a yearly immigration bar visualization.
+
+09_Annotated_Bar_Charts.png
+Description: Adds value labels and annotations to vertical immigration bar charts.
+
+10_Horizontal_Bar_Chart_and_Conclusion.png
+Description: Creates the final horizontal country ranking chart and concludes the lab.

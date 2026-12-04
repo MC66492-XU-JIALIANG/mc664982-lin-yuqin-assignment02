@@ -1,0 +1,36 @@
+Screenshot Descriptions
+=======================
+
+Source long screenshot: Lab02 - CISC7204 Assgn02 Module 03 - Lab02 MC664982 LIN YUQIN.png
+Each PNG is a direct crop of the original long screenshot. The original image was not edited or overwritten.
+Adjacent crops intentionally overlap so that code and its corresponding output remain together.
+
+01_Introduction_Setup_and_Folium_Import.png
+Description: Introduces geospatial visualization and imports the Folium mapping library.
+
+02_World_Map_Basics.png
+Description: Creates the initial world maps and demonstrates map center and zoom settings.
+
+03_Regional_Maps_and_Zoom_Levels.png
+Description: Displays regional map examples at different centers and zoom levels.
+
+04_Map_Tile_Styles.png
+Description: Compares alternative Folium tile styles with the corresponding rendered map outputs.
+
+05_Police_Incident_Data_Preparation.png
+Description: Loads and inspects the police incident data and prepares geographic fields.
+
+06_San_Francisco_Map_and_Marker_Setup.png
+Description: Creates the San Francisco base map and prepares incident markers.
+
+07_Individual_Incident_Markers.png
+Description: Adds individual incident markers and displays the resulting interactive map.
+
+08_Marker_Clusters.png
+Description: Builds clustered crime markers and shows the completed cluster maps.
+
+09_Choropleth_Data_Preparation.png
+Description: Aggregates immigration data and prepares GeoJSON inputs for choropleth mapping.
+
+10_Choropleth_Map_and_Conclusion.png
+Description: Displays the completed choropleth map and concludes the geospatial lab.

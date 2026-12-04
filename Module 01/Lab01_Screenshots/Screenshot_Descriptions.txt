@@ -1,0 +1,36 @@
+Screenshot Descriptions
+=======================
+
+Source long screenshot: Lab01 - CISC7204 Assgn02 Module 01 - Lab01 MC664982 LIN YUQIN.png
+Each PNG is a direct crop of the original long screenshot. The original image was not edited or overwritten.
+Adjacent crops intentionally overlap so that code and its corresponding output remain together.
+
+01_Introduction_and_Dataset_Overview.png
+Description: Introduces the pandas lab, learning objectives, and the Canadian immigration dataset.
+
+02_Pandas_Setup_and_Initial_Data.png
+Description: Imports pandas, loads the dataset, and displays the first records for verification.
+
+03_Dataframe_Dimensions_and_Columns.png
+Description: Examines dataframe dimensions, column labels, data types, and their displayed outputs.
+
+04_Data_Cleaning_and_Index_Preparation.png
+Description: Cleans the dataset and prepares country indexing while retaining the resulting tables.
+
+05_Column_Selection_Operations.png
+Description: Demonstrates selecting individual and multiple dataframe columns with visible results.
+
+06_Row_Selection_with_Loc_and_Iloc.png
+Description: Uses loc and iloc to retrieve country records and shows the returned values.
+
+07_Year_Slicing_and_Subsetting.png
+Description: Selects year ranges and subsets of immigration data with the corresponding outputs.
+
+08_Filtering_and_Data_Transformation.png
+Description: Applies conditional filtering and transformations and displays the transformed data.
+
+09_Sorting_and_Index_Management.png
+Description: Sorts immigration values and demonstrates index reset and related dataframe operations.
+
+10_Final_Exercises_and_Conclusion.png
+Description: Completes the final pandas exercises and presents the concluding notebook results.

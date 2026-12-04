@@ -1,0 +1,36 @@
+Screenshot Descriptions
+=======================
+
+Source long screenshot: Lab03 - CISC7204 Assgn02 Module 02 - Lab03 MC664982 LIN YUQIN.png
+Each PNG is a direct crop of the original long screenshot. The original image was not edited or overwritten.
+Adjacent crops intentionally overlap so that code and its corresponding output remain together.
+
+01_Introduction_Setup_and_Data_Loading.png
+Description: Introduces direct Matplotlib plotting and loads and prepares the immigration data.
+
+02_Basic_Line_Plot.png
+Description: Creates the first immigration line plot directly with Matplotlib.
+
+03_Line_Plot_Customization.png
+Description: Applies markers, colors, labels, and layout improvements to line charts.
+
+04_Haiti_Trend_and_Annotations.png
+Description: Plots the Haiti immigration trend and adds the required recession annotations.
+
+05_Scatter_Plot_Analysis.png
+Description: Creates scatter plots of yearly immigration totals with displayed outputs.
+
+06_Vertical_Bar_Chart_Exercises.png
+Description: Builds ranked vertical bar charts for selected countries.
+
+07_Histogram_Fundamentals.png
+Description: Creates the first immigration histogram and prepares country comparisons.
+
+08_Grouped_Histograms_and_Pie_Chart.png
+Description: Compares countries with grouped histograms and creates a continent pie chart.
+
+09_Subplot_Construction.png
+Description: Combines multiple completed visualizations using Matplotlib subplot layouts.
+
+10_Final_Subplot_Dashboard_and_Conclusion.png
+Description: Displays the final multi-chart layout and concludes the plotting exercise.

@@ -1,0 +1,36 @@
+Screenshot Descriptions
+=======================
+
+Source long screenshot: Lab02 - CISC7204 Assgn02 Module 02 - Lab02 MC664982 LIN YUQIN.png
+Each PNG is a direct crop of the original long screenshot. The original image was not edited or overwritten.
+Adjacent crops intentionally overlap so that code and its corresponding output remain together.
+
+01_Introduction_Setup_and_Data_Preparation.png
+Description: Introduces pie, box, scatter, and bubble plots and prepares the dataset.
+
+02_Continent_Immigration_Pie_Chart.png
+Description: Aggregates immigration by continent and creates the first pie chart.
+
+03_Customized_Pie_Charts_and_Box_Plot_Introduction.png
+Description: Customizes pie charts and introduces the box-plot analysis section.
+
+04_Canada_Box_Plot_and_Statistics.png
+Description: Creates the Canada box plot and displays the descriptive statistics used to interpret it.
+
+05_Multiple_Box_Plots_and_Subplot_Layouts.png
+Description: Compares distributions using multiple box plots and subplot arrangements.
+
+06_Country_Data_Preparation_for_Comparisons.png
+Description: Builds country comparison tables and prepares data for later plots.
+
+07_Country_Box_Plots_and_Scatter_Setup.png
+Description: Completes country box-plot comparisons and begins scatter-plot analysis.
+
+08_Scatter_Plot_and_Regression_Line.png
+Description: Plots yearly totals and overlays the fitted linear trend with supporting calculations.
+
+09_China_and_India_Bubble_Plot.png
+Description: Normalizes data and creates the bubble comparison for China and India.
+
+10_Brazil_Argentina_Bubble_Plot_and_Conclusion.png
+Description: Creates the final Brazil and Argentina bubble chart and concludes the lab.

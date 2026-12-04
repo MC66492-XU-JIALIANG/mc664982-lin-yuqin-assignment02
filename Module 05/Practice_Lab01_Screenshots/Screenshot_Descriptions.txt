@@ -1,0 +1,36 @@
+Screenshot Descriptions
+=======================
+
+Source long screenshot: Lab01 - CISC7204 Assgn02 Module 05Practice - Lab01 MC664982 LIN YUQIN.png
+Each PNG is a direct crop of the original long screenshot. The original image was not edited or overwritten.
+Adjacent crops intentionally overlap so that code and its corresponding output remain together.
+
+01_Project_Introduction_and_Setup.png
+Description: Introduces the Australian wildfire practice project and imports the required libraries.
+
+02_Dataset_Loading_and_Inspection.png
+Description: Loads the wildfire dataset and verifies its columns, records, and data types.
+
+03_Yearly_Fire_Area_Line_Plot.png
+Description: Creates the yearly estimated fire-area line chart with its code and result.
+
+04_Monthly_Fire_Area_Line_Plot.png
+Description: Creates the monthly fire-area trend chart and displays the completed output.
+
+05_Regional_Fire_Brightness_Bar_Chart.png
+Description: Compares mean fire brightness across regions using a bar chart.
+
+06_Regional_Vegetation_Fire_Pie_Charts.png
+Description: Creates and refines regional vegetation-fire percentage pie charts.
+
+07_Fire_Brightness_Histogram.png
+Description: Builds the overall histogram of mean estimated fire brightness.
+
+08_Regional_Stacked_Histograms.png
+Description: Compares fire-brightness distributions across regions using stacked histograms.
+
+09_Confidence_and_Radiative_Power_Scatter_Plot.png
+Description: Analyzes confidence against radiative power using a scatter plot.
+
+10_Australian_Region_Map_and_Conclusion.png
+Description: Maps the seven Australian regions and concludes the wildfire analysis lab.

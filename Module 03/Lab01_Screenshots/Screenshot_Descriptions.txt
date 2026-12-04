@@ -1,0 +1,36 @@
+Screenshot Descriptions
+=======================
+
+Source long screenshot: Lab01 - CISC7204 Assgn02 Module 03 - Lab01 MC664982 LIN YUQIN.png
+Each PNG is a direct crop of the original long screenshot. The original image was not edited or overwritten.
+Adjacent crops intentionally overlap so that code and its corresponding output remain together.
+
+01_Introduction_Setup_and_Data_Loading.png
+Description: Introduces waffle charts, word clouds, and regression plots and loads the data.
+
+02_Waffle_Chart_Data_Calculation.png
+Description: Calculates country proportions and constructs the initial waffle representation.
+
+03_Waffle_Chart_Construction.png
+Description: Builds and displays detailed waffle charts with legends and labels.
+
+04_Custom_Waffle_Chart_Function.png
+Description: Defines reusable waffle-chart logic and applies it to additional country groups.
+
+05_Alice_Word_Clouds.png
+Description: Loads the text data and produces the initial Alice in Wonderland word clouds.
+
+06_Masked_Word_Cloud.png
+Description: Applies an image mask and displays the shaped Alice word cloud.
+
+07_Immigration_Word_Cloud_and_Bar_Charts.png
+Description: Creates an immigration word cloud and begins categorical bar-chart analysis.
+
+08_Categorical_and_Regression_Plots.png
+Description: Displays categorical charts and introduces regression analysis.
+
+09_Regression_Plot_Comparisons.png
+Description: Creates and compares several fitted regression plots for immigration trends.
+
+10_Final_Regression_Analysis_and_Conclusion.png
+Description: Completes the regression comparisons and concludes the advanced visualization lab.
