@@ -1,0 +1,5 @@
+﻿field,meaning,unit_or_format,source_or_transformation,notes
+year,Calendar year used to align the two annual series,Integer year,Common calendar year key,2009–2025; 17 matched observations
+visitor_arrivals,Total annual visitor arrivals to Macao,Number of arrivals/trips,Macao Government Tourism Office Data Plus,"Arrivals are trips, not unique people; provider notes a classification change in April 2015"
+visitor_growth_pct,Year-on-year percentage change in visitor arrivals,Percent (%),Calculated from annual visitor_arrivals,Growth rate; interpret the 2020 collapse and 2023 rebound as exceptional years
+gdp_growth_pct,"Annual real GDP growth rate for Macao SAR, China",Percent (%),World Bank WDI indicator NY.GDP.MKTP.KD.ZG,Annual GDP growth; not attributable to tourism alone
